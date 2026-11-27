@@ -1,7 +1,5 @@
 # Research-Skills
 
-> [ResearchTree](https://github.com/lyuzhenhong/ResearchTree) · [Research-Trellis](https://github.com/lyuzhenhong/Research-Trellis) · **Research-Skills** · [BlackHole-Env-Agent](https://github.com/lyuzhenhong/BlackHole-Env-Agent)
-
 **Portable, human-in-the-loop agent skills for theoretical-physics research: field surveys, idea feasibility checks, tree-structured research memory, and scientific writing.**
 
 Designed for coding and research agents including Codex, Claude Code, OpenCode, Kiro, and Cursor.
@@ -51,15 +49,6 @@ Copy any `<skill-name>/` directory into your agent's project or global skills fo
 
 - **`$RESEARCH_ROOT` (for `research-idea-check` & `research-topic-survey`)**: Set `RESEARCH_ROOT` to your local research workspace directory (or confirm it interactively when prompted).
 - **Optional Local OCR**: Both literature skills support an optional local PDF-to-Markdown OCR library (`MinerU-output/` + `<OCR_BATCH_SCRIPT>`), while working out of the box with Inspire, arXiv (including arXiv HTML), and ADS when no local OCR archive is configured.
-
-## Ecosystem
-
-| Repository | Responsibility |
-| --- | --- |
-| [ResearchTree](https://github.com/lyuzhenhong/ResearchTree) | Methodology docs, templates, and worked example for tree-structured human-agent research |
-| [Research-Trellis](https://github.com/lyuzhenhong/Research-Trellis) | Multi-agent task governance, specs, hooks, and cross-session handoffs |
-| **Research-Skills** (this repo) | Portable scientific workflow skills |
-| [BlackHole-Env-Agent](https://github.com/lyuzhenhong/BlackHole-Env-Agent) | Domain-specific theoretical-physics workflow & evidence-gated CLI prototype |
 
 ## License
 
